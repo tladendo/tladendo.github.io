@@ -138,7 +138,7 @@ p {
 }
 
 hr {
-  margin-bottom: 3em;
+  margin-bottom: 1.5em;
   height: 3px;
   background-color: black;
 }
@@ -304,4 +304,8 @@ hr.mini {
 
 .post pre.terminal code {
   background-color: #333;
+}
+
+.homepage .post p:first-child {
+    margin-top: 0;
 }
