@@ -2,8 +2,8 @@
 layout: default
 ---
 
-<div class="homepage">
-    <div class="post homepage"> 
+<div class="homepage" style="display: flex; align-items: flex-start; gap: 30px;">
+    <div class="post" style="flex: 1; min-width: 0;"> 
         <p>
             I am a PhD candidate at Stanford University.
             My research focuses on political theory, especially Marx.
@@ -16,6 +16,7 @@ layout: default
         </p>
     
         <img class="portrait"
+            style="width: 250px; max-width: 40%; height: auto; flex-shrink: 0;"
             src="{{ '/images/portrait.jpg' | relative_url }}"
             alt="Portrait">
     </div>
