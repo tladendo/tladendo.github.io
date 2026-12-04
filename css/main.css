@@ -48,6 +48,13 @@ body {
   font-family: Chunk;
 }
 
+.portrait {
+  width: 250px;
+  max-width: 40%;
+  height: auto;
+  flex-shrink: 0;
+}
+
 .postindex {
   font-family: Chunk;
   font-weight: normal;
