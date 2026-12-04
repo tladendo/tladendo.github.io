@@ -47,12 +47,32 @@ body {
   font-weight: normal;
   font-family: Chunk;
 }
+.homepage {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
 
+.homepage .post {
+    flex: 1;
+    min-width: 0;
+}
 .portrait {
   width: 250px;
   max-width: 40%;
   height: auto;
   flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+    .homepage {
+        flex-direction: column-reverse;
+    }
+
+    .portrait {
+        max-width: 100%;
+        align-self: center;
+    }
 }
 
 .postindex {
@@ -68,6 +88,7 @@ table {
   font-size: inherit;
   font: 100%;
 }
+
 
 /*****************************************************************************/
 /*
